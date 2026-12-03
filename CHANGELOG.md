@@ -16,7 +16,8 @@ follow [Semantic Versioning](https://semver.org/).
 - Legacy pak compression read as `ECompressionFlags`, with Oodle support.
 - `PakBuilder::oodle` lets the host supply the Oodle decompressor.
 - C bindings (`repak_bind`, a cdylib) and a C# wrapper (`repak_cs`) with tests. The bindings load
-  Oodle only from the DLL that `REPAK_OODLE_DLL` names, never from the network.
+  Oodle only from the DLL that `REPAK_OODLE_DLL` names, never from the network. The C# wrapper
+  reports failures as `IOException` and its `Compression` enum includes LZ4.
 
 ### Changed
 - **Breaking:** `Error::OodleUnavailable` carries the Oodle getter's error text
