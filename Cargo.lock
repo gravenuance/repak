@@ -610,7 +610,7 @@ checksum = "384b8ab6d37215f3c5301a95a4accb5d64aa607f1fcb26a11b5303878451b4fe"
 
 [[package]]
 name = "oodle_loader"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "hex",
  "libloading",
@@ -740,7 +740,7 @@ checksum = "41d60ef07df457506a0a1a2073112eb4aae5733dbd2813c3da77d1b0fd441158"
 
 [[package]]
 name = "repak"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "aes",
  "base64",
@@ -760,7 +760,7 @@ dependencies = [
 
 [[package]]
 name = "repak_bind"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "aes",
  "libloading",
@@ -769,7 +769,7 @@ dependencies = [
 
 [[package]]
 name = "repak_cli"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "aes",
  "assert_cmd",

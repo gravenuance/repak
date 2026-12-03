@@ -3,10 +3,10 @@ resolver = "2"
 members = ["repak", "repak_bind", "repak_cli"]
 
 [workspace.package]
-repository = "https://github.com/trumank/repak"
+repository = "https://github.com/gravenuance/repak"
 authors = ["spuds", "trumank"]
 license = "MIT OR Apache-2.0"
-version = "0.2.3"
+version = "0.3.0"
 edition = "2021"
 keywords = ["unreal-engine", "pak", "unrealpak"]
 
