@@ -145,7 +145,9 @@ enum Action {
 }
 
 #[derive(Parser, Debug)]
-#[command(author, version)]
+// A fixed bin_name keeps the usage line `repak` on Windows too (not `repak.exe`),
+// so it matches the README that `tests/docs.rs` checks.
+#[command(author, version, bin_name = "repak")]
 struct Args {
     /// 256 bit AES encryption key as base64 or hex string if the pak is encrypted
     #[arg(short, long)]

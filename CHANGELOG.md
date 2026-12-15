@@ -6,6 +6,10 @@ follow [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Fixed
+- `repak_cli --help` names the program `repak` on Windows too, not `repak.exe`, so it matches the
+  README.
+
 ## [0.3.0] - 2026-12-03
 
 ### Added
