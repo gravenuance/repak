@@ -1,0 +1,3 @@
+# The tests compare these byte for byte: with the paks' contents, and with the help text repak prints.
+repak/tests/pack/root/** -text
+README.md text eol=lf
